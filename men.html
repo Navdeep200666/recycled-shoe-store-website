@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEN</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="menstyle.css">
+    <link rel="stylesheet" href="addtocartstyle.css">
+</head>
+
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white">
+    <div class="container-fluid">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <a class="navbar-brand mx-auto" href="index.html">
+        <img class="me-4"src="image/site-logo.svg" alt="Logo" width="139" height="24">
+      </a>
+      
+      <a class="nav-link d-lg-none position-relative" href="#" id="cartIconMobile"><i class="fa-solid fa-briefcase"></i><span class="cart-count" id="cartCountMobile">0</span></a>
+      
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-2">
+          <li class="nav-item"><a class="nav-link" href="men.html">MEN</a></li>
+          <li class="nav-item"><a class="nav-link" href="women.html">WOMEN</a></li>
+          <li class="nav-item"><a class="nav-link" href="collection.html">COLLECTION</a></li>
+        </ul>
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="ourstory.html">OUR STORY</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">CONTACT</a></li>
+          <li class="nav-item d-none d-lg-block"><a class="nav-link position-relative" href="#" id="cartIcon"><i class="fa-solid fa-briefcase fs-4 text-dark"></i><span class="cart-count" id="cartCount">0</span></a></li>
+          <li class="nav-item"><a class="nav-link" href="#"><i class="fa-solid fa-user fs-5 text-dark"></i></a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+   
+    <!-- mulltimages of shoes -->
+
+
+<section style="background: #f1f1ef;padding:5px 0 5px 0;">
+    <div class="men-page container py-5">
+
+  <!-- Page Title -->
+  <h1 class="men-title mb-4">Men</h1>
+
+  <!-- Filter + Sorting Bar -->
+  <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-3">
+
+    <div class="d-flex align-items-center gap-4">
+      <button class="filter-btn">
+        <i class="fa-solid fa-bars"></i> FILTER SHOES
+      </button>
+      <span class="result-text">Showing all results</span>
+    </div>
+
+    <div class="d-flex align-items-center gap-3">
+      <select class="form-select sorting font-size18" style="width:200px;">
+        <option value="default">Default sorting</option>
+        <option value="price-low">Price low to high</option>
+        <option value="price-high">Price high to low</option>
+      </select>
+
+      <i class="fa-solid fa-table-cells"></i>
+      <i class="fa-solid fa-grip"></i>
+    </div>
+
+  </div>
+
+  <!-- Products Grid -->
+  <div class="row g-4" id="menProductRow"></div>
+  </div>
+
+</section>
+
+<!--common thing   -->
+
+
+<section class="hero-main">
+
+
+  <div class="container hero-content text-center text-white">
+    <h1>Better for People & the Planet</h1>
+    <p>
+      Ut eget at et aliquam sit quis nisl, pharetra et ac pharetra est dictum in vulputate
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#" class="btn btn-light rounded-0">SHOP MEN</a>
+      <a href="#" class="btn btn-light rounded-0">SHOP WOMEN</a>
+    </div>
+  </div>
+
+  
+</section>
+
+<!-- 🔹 FEATURES BAR -->
+<section class="features-bar mt-4 mb-2">
+  <div class="container">
+    <div class="row  text-center">
+
+      <div class="col-md-4 feature">
+       <i class="fa-solid fa-lock"></i>
+        <span>Secure Payment</span>
+      </div>
+
+      <div class="col-md-4 feature">
+       <i class="fa-solid fa-truck"></i>
+        <span>Express Shipping</span>
+      </div>
+
+      <div class="col-md-4 feature">
+         <i class="fa-solid fa-arrows-rotate"></i>
+        <span>Free Return</span>
+      </div>
+
+    </div>
+  </div>
+  <hr>
+</section>
+
+
+
+<!-- footer -->
+
+
+<!-- 🔹 FOOTER SECTION -->
+<footer class="site-footer py-5">
+  <div class="container">
+    <div class="row  gy-4">
+
+      <!-- Brand + Text -->
+      <div class="col-md-3 d-flex flex-column justify-content-evenly">
+        <h5 class="footer-logo"><img src="image/site-logo.svg" alt=""></h5>
+        <p class="footer-text ">
+          Praesent eget tortor sit risus <br> egestas nulla pharetra ornare <br>
+          quis bibendum est bibendum <br> sapien proin  nascetur
+        </p>
+
+        <div class="footer-social">
+   
+    <i class="fa-brands fa-instagram"></i>
+    <i class="fa-brands fa-pinterest-p"></i>
+    <i class="fa-brands fa-facebook"></i>
+    <i class="fa-brands fa-twitter"></i>
+ 
+        </div>
+      </div>
+
+      <!-- Shop -->
+      <div class="col-md-3 d-flex flex-column justify-content-evenly">
+        <h5 class="footer-title">Shop</h5>
+        <ul class=" d-flex flex-column footer-links">
+          <li><a href="#">Shop Men</a></li>
+          <li><a href="#">Shop Women</a></li>
+          <li><a href="#">Lookbook</a></li>
+          <li><a href="#">Gift Card</a></li>
+          <li><a href="#">Sale</a></li>
+        </ul>
+      </div>
+
+      <!-- About -->
+      <div class="col-md-3">
+        <h5 class="footer-title">About</h5>
+        <ul class=" d-flex flex-column footer-links">
+          <li><a href="#">Our Story</a></li>
+          <li><a href="#">Our Materials</a></li>
+          <li><a href="#">Our Value</a></li>
+          <li><a href="#">Sustainability</a></li>
+          <li><a href="#">Manufacture</a></li>
+        </ul>
+      </div>
+
+      <!-- Need Help -->
+      <div class="col-md-3">
+        <h5 class="footer-title">Need Help?</h5>
+        <ul class=" d-flex flex-column footer-links">
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Shipping & Returns</a></li>
+          <li><a href="#">Shoe Care</a></li>
+          <li><a href="#">Size Chart</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+ 
+</footer>
+
+<!-- main footer -->
+ <footer class="footer-bottom py-3">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- Left Text -->
+      <div class="col-md-6 text-center text-md-start mb-2 mb-md-0">
+        <p class="mb-0 small text-muted color2 footer-text">
+          © 2026 Recycled Shoe Store. Powered by Recycled Shoe Store.
+        </p>
+      </div>
+
+      <!-- Right Icons -->
+      <div class="col-md-6 text-center text-md-end">
+        <img src="/image/payment-icons.png" alt="Stripe" class="me-2">
+       
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+
+
+
+  <!-- Cart Sidebar -->
+  <div class="offcanvas offcanvas-end" id="cartSidebar" tabindex="-1">
+    <div class="offcanvas-header">
+      <div class="cart-title">Shopping Cart</div>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column" id="cartItemsContainer">
+      <div class="cart-footer mt-auto">
+        <div class="d-flex justify-content-between mb-3">
+          <div class="product-name">Subtotal:</div>
+          <div class="price" id="cartSubtotal">$0.00</div>
+        </div>
+        <div class="cart-btn">VIEW CART</div>
+        <div class="cart-btn">CHECKOUT</div>
+      </div>
+    </div>
+  </div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="cart.js"></script>
+<script src="products.js"></script>
+</body>
+</html>
+       

@@ -1,0 +1,154 @@
+{
+  "categories": [
+    {
+      "name": "Men",
+      "products": [
+        {
+          "name": "Men’s Earth-Tone Sneaker",
+          "type": "Sneaker",
+          "price": 74.00,
+          "original_price": null,
+          "image": "/image/shoeproduct7.jpg"
+        },
+        {
+          "name": "Men’s Green Running",
+          "type": "Running",
+          "price": 89.90,
+          "original_price": 104.90,
+          "image": "/image/shoeproduct2.jpg"
+        },
+        {
+          "name": "Men’s Moonstone Sneaker",
+          "type": "Sneaker",
+          "price": 74.90,
+          "original_price": null,
+          "image": "/image/shoeproduct4.jpg"
+        },
+        {
+          "name": "Men’s Navy Running",
+          "type": "Running",
+          "price": 104.90,
+          "original_price": null,
+          "image": "/image/shoeproduct4.jpg"
+        },
+        {
+          "name": "Men’s Red Running",
+          "type": "Running",
+          "price": 69.90,
+          "original_price": 79.90,
+          "image": "/image/shoeproduct8.jpg"
+        },
+        {
+          "name": "Men’s Black Running",
+          "type": "Running",
+          "price": 69.90,
+          "original_price": 79.90,
+          "image": "/image/shoeproduct8.jpg"
+        },
+        {
+          "name": "Men’s classic blue",
+          "type": "Running",
+          "price": 69.90,
+          "original_price": 79.90,
+          "image": "/image/shoeproduct8.jpg"
+        },
+        {
+          "name": "Men’s Classic Mint",
+          "type": "Running",
+          "price": 69.90,
+          "original_price": 79.90,
+          "image": "/image/shoeproduct8.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Women",
+      "products": [
+        {
+          "name": "Women’s Green Training",
+          "type": "Training",
+          "price": 49.90,
+          "original_price": 64.90,
+          "image": "/image/shoeproduct3.jpg"
+        },
+        {
+          "name": "Women’s Mint Sneaker",
+          "type": "Sneaker",
+          "price": 89.90,
+          "original_price": null,
+          "image": "/image/shoeproduct1.jpg"
+        },
+        {
+          "name": "Women’s Orange Sneaker",
+          "type": "Sneaker",
+          "price": 44.90,
+          "original_price": null,
+          "image": "/image/shoeproduct2.jpg"
+        },
+        {
+          "name": "Women’s Peach Training",
+          "type": "Training",
+          "price": 57.90,
+          "original_price": 69.90,
+          "image": "/image/shoeproduct9.jpg"
+        },
+        {
+          "name": "Women’s Pink Suede",
+          "type": "Suede",
+          "price": 59.90,
+          "original_price": null,
+          "image": "/image/shoeproduct8.jpg"
+        },
+        {
+          "name": "Women’s Pink Training",
+          "type": "Training",
+          "price": 54.90,
+          "original_price": 64.90,
+          "image": "/image/shoeproduct7.jpg"
+        },
+        {
+          "name": "Women’s Tan Sneaker",
+          "type": "Sneaker",
+          "price": 80.00,
+          "original_price": 89.90,
+          "image": "/image/shoeproduct6.jpg"
+        },
+        {
+          "name": "Women’s Tosca City Run",
+          "type": "Running",
+          "price": 64.00,
+          "original_price": null,
+          "image": "/image/shoeproduct5.jpg"
+        },
+        {
+          "name": "Women’s Blue Training",
+          "type": "Training",
+          "price": 60.00,
+          "original_price": 69.90,
+          "image": "/image/shoeproduct4.jpg"
+        },
+        {
+          "name": "Women’s Candy City Run",
+          "type": "Running",
+          "price": 40.00,
+          "original_price": 54.90,
+          "image": "/image/shoeproduct3.jpg"
+        },
+        {
+          "name": "Women’s Choco City Run",
+          "type": "Running",
+          "price": 64.00,
+          "original_price": null,
+          "image": "/image/shoeproduct2.jpg"
+        },
+        {
+          "name": "Women’s Cream Suede",
+          "type": "Suede",
+          "price": 59.90,
+          "original_price": null,
+          "image": "/image/shoeproduct1.jpg"
+        }
+      ]
+    }
+  ]
+}

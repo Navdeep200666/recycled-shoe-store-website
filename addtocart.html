@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="addtocartstyle.css">
+</head>
+<body>
+
+    <div class="offcanvas offcanvas-end" id="cartSidebar">
+
+  <div class="offcanvas-header">
+    <div class="cart-title">Shopping Cart</div>
+    <button class="btn-close" data-bs-dismiss="offcanvas"></button>
+  </div>
+
+  <div class="offcanvas-body d-flex flex-column" id="cartItemsContainer">
+
+    <!-- FOOTER -->
+    <div class="cart-footer mt-auto">
+
+      <div class="d-flex justify-content-between mb-5">
+        <div class="product-name">Subtotal:</div>
+        <div class="price" id="cartSubtotal">$0.00</div>
+      </div>
+
+      <div class="cart-btn" onclick="window.location.href='viewcart.html'">VIEW CART</div>
+      <div class="cart-btn">CHECKOUT</div>
+
+    </div>
+
+  </div>
+
+</div>
+    
+</body>
+</html>

@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>product-details</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="womenstyle.css">
+    <link rel="stylesheet" href="product-detail.css">
+    <link rel="stylesheet" href="addtocartstyle.css">
+</head>
+
+
+<body>
+     <nav class="navbar navbar-expand-lg navbar-light bg-white">
+    <div class="container-fluid">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <a class="navbar-brand mx-auto" href="index.html">
+        <img class="me-4"src="image/site-logo.svg" alt="Logo" width="139" height="24">
+      </a>
+      
+      <a class="nav-link d-lg-none position-relative" href="#" id="cartIconMobile"><i class="fa-solid fa-briefcase"></i><span class="cart-count" id="cartCountMobile">0</span></a>
+      
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-2">
+          <li class="nav-item"><a class="nav-link" href="men.html">MEN</a></li>
+          <li class="nav-item"><a class="nav-link" href="women.html">WOMEN</a></li>
+          <li class="nav-item"><a class="nav-link" href="collection.html">COLLECTION</a></li>
+        </ul>
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="ourstory.html">OUR STORY</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">CONTACT</a></li>
+          <li class="nav-item d-none d-lg-block"><a class="nav-link position-relative" href="#" id="cartIcon"><i class="fa-solid fa-briefcase fs-4 text-dark"></i><span class="cart-count" id="cartCount">0</span></a></li>
+          <li class="nav-item"><a class="nav-link" href="#"><i class="fa-solid fa-user fs-5 text-dark"></i></a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+   
+
+ <!-- Product Detail Section -->
+  <section style="background-color: #f1f1ef;padding-top:10px;">
+    <div class="product-detail-section container  py-5">
+        <div class="row">
+            <div class="col-md-5">
+                <div class="product-image">
+                    <img id="productImage" src="image/shoeproduct1.jpg" alt="Product">
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="product-info">
+                    <div class="product-breadcrumb">
+                        <div>
+                            <a href="#">Men</a>, <a href="#">Running</a>
+                        </div>
+                        <div class="product-navigation">
+                            <a class="nav-btn" href="#"><i class="fa-solid fa-angle-left"></i></a>
+                            <a class="nav-btn" href="#"><i class="fa-solid fa-angle-right"></i></a>
+                        </div>
+                    </div>
+                    <h1 id="productTitle" class="product-title">Men's Black Running</h1>
+                    <p id="productPrice" class="product-price">$79.00 <span style="font-size: 18px; color: #979a9b;">&amp; Free Shopping</span></p>
+                    <p class="product-description ">
+                        Auctor eros suspendisse tellus venenatis sodales purus non  pellentesque  amet, nunc sit eu, enim fringilla egestas pulvinar odio feugiat  consectetur egestas magna pharetra cursus risus, lectus enim eget euet lobortis faucibus.
+
+
+                    </p>
+                    <div style="display: flex; gap: 15px; align-items: center; margin-top:1px;">
+                        <div class="quantity-selector">
+                            <button class="qty-btn">-</button>
+                            <span class="qty-number">1</span>
+                            <button class="qty-btn">+</button>
+                        </div>
+                        <button class="btn add-to-cart-btn" id="addToCartBtn">ADD TO CART</button>
+                    </div>
+                    <hr style="border: 1.5px solid #724444b9; margin-top: 15px; width:500px;margin-left:0px;color:black; ">
+
+                    <div class="checkout-meta">
+                        <p class="checkout-categories">Categories: <a href="#">Men</a>, <a href="#">Sneaker</a></p>
+                        <div class="safe-checkout-box">
+                            <h3>Guaranteed Safe Checkout</h3>
+                            <div class="card-icons">
+                                <img src="image/payment-icons.png" alt="Secure payment methods" class="payment-logos">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+          <ul class="nav custom-tabs justify-content-start" id="productTabs" role="tablist">
+    <li class="nav-item" role="presentation">
+      <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#description" type="button">
+        Description
+      </button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" data-bs-toggle="tab" data-bs-target="#reviews" type="button">
+        Reviews (0)
+      </button>
+    </li>
+  </ul>
+
+  <!-- Tab Content -->
+  <div class="tab-content mt-4">
+    
+    <div class="tab-pane fade show active" id="description">
+      <p>
+        Auctor eros suspendisse tellus venenatis sodales purus non pellentesque amet, nunc sit eu,
+        enim fringilla egestas pulvinar odio feugiat consectetur egestas magna pharetra cursus risus,
+        lectus enim eget eu et lobortis faucibus.
+      </p>
+
+      <p>
+        Eget odio justo ut scelerisque purus non aliquam adipiscing amet condimentum ligula diam erat
+        sodales pharetra accumsan pellentesque at sem at eget ac hendrerit odio enim felis sit augue
+        lorem egestas dictum vestibulum a etiam nisi, elit augue volutpat porta scelerisque nullam at
+        leo faucibus cursus metus.
+      </p>
+
+      <p>
+        Viverra nunc iaculis id sed diam nam quam id sapien pellentesque quam sed eu augue id ac tempus
+        aliquam facilisis vivamus eget nisi id.
+      </p>
+    </div>
+
+    <div class="tab-pane fade" id="reviews">
+      <p>No reviews yet.</p>
+    </div>
+
+  </div>
+  <div>
+
+    </section>
+
+  <!-- Cart Sidebar -->
+  <div class="offcanvas offcanvas-end" id="cartSidebar" tabindex="-1">
+    <div class="offcanvas-header">
+      <div class="cart-title">Shopping Cart</div>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column" id="cartItemsContainer">
+      <div class="cart-footer mt-auto">
+        <div class="d-flex justify-content-between mb-3">
+          <div class="product-name">Subtotal:</div>
+          <div class="price" id="cartSubtotal">$0.00</div>
+        </div>
+        <div class="cart-btn">VIEW CART</div>
+        <div class="cart-btn">CHECKOUT</div>
+      </div>
+    </div>
+  </div>
+
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="cart.js"></script>
+<script src="product-detail.js"></script>
+</html>

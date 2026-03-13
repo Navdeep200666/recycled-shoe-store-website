@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Quiz App</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.quiz-container {
+  background: white;
+  padding: 25px;
+  width: 420px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2 { margin-bottom: 10px; }
+
+.btn {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn:hover { background: #0056b3; }
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+#nextBtn{
+   background:rgba(222, 11, 46, 0.929);
+   width:70px;
+   
+}
+
+.hide { display: none; }
+</style>
+</head>
+
+<body>
+
+<div class="quiz-container">
+  <div class="info">
+    <span>Score: <span id="score">0</span></span>
+    <span>Time: <span id="time">15</span>s</span>
+  </div>
+
+  <h2 id="question">Loading...</h2>
+  <div id="answers"></div>
+
+  <button id="nextBtn" class="btn hide">Next Question</button>
+</div>
+
+<script>
+const questionEl = document.getElementById("question");
+const answersEl = document.getElementById("answers");
+const scoreEl = document.getElementById("score");
+const timeEl = document.getElementById("time");
+const nextBtn = document.getElementById("nextBtn");
+
+let questions = [];
+let currentIndex = 0;
+let score = 0;
+let timer;
+let timeLeft = 15;
+
+// Fetch quiz questions from API
+async function loadQuestions() {
+  const res = await fetch("https://opentdb.com/api.php?amount=10&type=multiple");
+  const data = await res.json();
+  questions = data.results;
+  showQuestion();
+}
+
+function startTimer() {
+  timeLeft = 15;
+  timeEl.textContent = timeLeft;
+
+  timer = setInterval(() => {
+    timeLeft--;
+    timeEl.textContent = timeLeft;
+
+    if (timeLeft === 0) {
+      clearInterval(timer);
+      nextBtn.classList.remove("hide");
+      disableAnswers();
+    }
+  }, 1000);
+}
+
+function showQuestion() {
+  clearInterval(timer);
+  nextBtn.classList.add("hide");
+  answersEl.innerHTML = "";
+
+  const q = questions[currentIndex];
+  questionEl.innerHTML = decodeHTML(q.question);
+
+  let options = [...q.incorrect_answers];
+  options.push(q.correct_answer);
+  options.sort(() => Math.random() - 0.5);
+
+  options.forEach(option => {
+    const btn = document.createElement("button");
+    btn.className = "btn";
+    btn.innerHTML = decodeHTML(option);
+
+    btn.onclick = () => selectAnswer(option, q.correct_answer, btn);
+    answersEl.appendChild(btn);
+  });
+
+  startTimer();
+}
+
+function selectAnswer(selected, correct, btn) {
+  clearInterval(timer);
+
+  if (selected === correct) {
+    score++;
+    scoreEl.textContent = score;
+    btn.style.background = "green";
+  } else {
+    btn.style.background = "red";
+  }
+
+  disableAnswers();
+  nextBtn.classList.remove("hide");
+}
+
+function disableAnswers() {
+  const buttons = answersEl.querySelectorAll("button");
+  buttons.forEach(btn => btn.disabled = true);
+}
+
+nextBtn.onclick = () => {
+  currentIndex++;
+
+  if (currentIndex < questions.length) {
+    showQuestion();
+  } else {
+    showResult();
+  }
+};
+
+function showResult() {
+  questionEl.innerHTML = "Quiz Finished!";
+  answersEl.innerHTML = `<h3>Your score: ${score} / ${questions.length}</h3>`;
+  nextBtn.style.display = "none";
+}
+
+function decodeHTML(html) {
+  const txt = document.createElement("textarea");
+  txt.innerHTML = html;
+  return txt.value;
+}
+
+loadQuestions();
+</script>
+
+</body>
+</html>
